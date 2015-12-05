@@ -25,6 +25,11 @@ ACTAS
 
 [Acta 9](https://drive.google.com/open?id=1pzspw0KKZSO_cvZiz4YzX2ykqNymKZCaUoefHxrpfyY)
 
+-----------------------------------------------
+PLANIFICACIÓN Y COSTES
+
+[Planificación y Costes. Diagrama Gant](https://drive.google.com/open?id=0B30XicTIqQM7NmJVVFYyVk5FejQ)
+
 
 -------------------------------------------------
 DIAGRAMAS
