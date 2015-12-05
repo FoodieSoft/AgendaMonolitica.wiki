@@ -7,3 +7,23 @@ Puedes encontrarnos en: Página web: https://sites.google.com/site/foodiesoft/ T
 -------------------------------
 ACTAS
 
+[Acta 1](https://drive.google.com/open?id=13sgn7gTX4vCLwaaue8xxsOHdG91Mj5RKFu22q-210ps)
+
+[Acta 2](https://drive.google.com/open?id=1kepOLEhjHLfaWB0z0oEPQ8hqvB-cny_xXPLuP-KnE3s)
+
+[Acta 3](https://drive.google.com/open?id=1bt_VoUCKjCd1-6tMdKrxAsP_dDPuJuEK7IsF3zsOZas)
+
+[Acta 4](https://drive.google.com/open?id=1bt_VoUCKjCd1-6tMdKrxAsP_dDPuJuEK7IsF3zsOZas)
+
+[Acta 5](https://drive.google.com/open?id=1De5eLQ4cWxxujJ2HI2kbn7TkkNtvjPhgM1vjiXssDoI)
+
+[Acta 6](https://drive.google.com/open?id=1-FkNlxCxH4d6MIFYoaFeKblcWjgbUV_wLz5aBPKJlRQ)
+
+[Acta 7](https://drive.google.com/open?id=1wZnOfArNnzR4fC7E70vk2XmIfJagaXnI3-zvGDE6dAY)
+
+[Acta 8](https://drive.google.com/open?id=1Yvk7FEjwhHvCYBpLFUhjmQqil4Ag8wRx5xNF8OuR43Q
+
+[Acta 10](https://drive.google.com/open?id=1pzspw0KKZSO_cvZiz4YzX2ykqNymKZCaUoefHxrpfyY)
+-------------------------------------------------
+DIAGRAMAS
+[Diagramas UML](https://drive.google.com/open?id=0B6N2QuvV5kENRDJuYkhFTDFkSDg)
